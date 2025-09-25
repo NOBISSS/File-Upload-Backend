@@ -1,0 +1,33 @@
+Cloudinary is a media managment platform which is used to store files 
+CONNECTIVITY FOR Cloudinary Make a file in config for connect to Cloudinary
+in that file you have to make instance of Cloudinary and use v2 and make a function in that function
+you have to use method config and in that method in object you have to write appropriate details
+like cloudname,api_key,api_secret this all things you got from Cloudinary official website 
+cloud name get from dashboard,api_key and api_secret will get from settings -> API Keys
+Example:
+cloudinary.config({
+            cloud_name:process.env.CLOUD_NAME,
+            api_key:process.env.API_KEY,
+            api_secret:process.env.API_SECRET
+        })
+
+
+
+//SAVING ON SERVER
+localFileUpload handler mai voh media file ko fetch karke particular directory of server mai rakh dega
+
+__dirname:double underscord means current directory you are in 
+example i am right now in controller -> fileUpload.js file
+
+
+REFERED BOOK:
+IN network book read concept SMTP 
+AWS SQS,SNS
+
+
+
+IN ENV YOU HAVE TO DECLARE VARIABLES AND GIVE VALUES:WITH SPECIFIC VARIABLES
+::THIS IS LOREM(DUMMY) VALUES ::
+CLOUD_NAME=dc9uwdakfl
+API_KEY=45123134564123165443
+API_SECRET=JKp2V6MEE-R1231x8sPseW9kPjg
